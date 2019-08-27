@@ -6,3 +6,16 @@ If the right part is nil the left part will stay with no changes.
 infix operator =? : AssignmentPrecedence
 func =? <Type>(lhs: inout Type, rhs: Type?) -> Void
 ```
+
+### example:
+
+```swift
+var intVar = 0
+intVar =? optinalInt 
+```
+
+This is equal to:
+```swift
+var intVar = optinalInt ?? 0
+```
+
