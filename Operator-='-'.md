@@ -11,10 +11,12 @@ precedencegroup LogicalFollowng {
 infix operator => : LogicalFollowng
 ```
 One is Bool => Bool. This is an implication function.
+```
 true => true - true.
 true => false - false
 false => true - false
 false => false - true
+```
 ```swift
 func => (lhs: Bool, rhs: Bool) -> Bool
 ```
