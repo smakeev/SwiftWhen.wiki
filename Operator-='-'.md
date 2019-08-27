@@ -24,7 +24,9 @@ In other case it returns nil.
 ```swift
 func => <Type>(lhs: Bool, rhs: () -> Type) -> Type? 
 ```
-
+```swift
+let result = condition => { value }
+```
 This is equal to:
 ```swift
 let result = condition ? value : nil
