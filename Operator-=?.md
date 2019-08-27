@@ -1,4 +1,4 @@
-=? is an assign operator. It will assign only if the right part is not nil.
+## =? is an assign operator. It will assign only if the right part is not nil.
 If the right part is nil the left part will stay with no changes.
 
 infix operator =? : AssignmentPrecedence
