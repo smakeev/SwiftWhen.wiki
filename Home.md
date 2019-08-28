@@ -31,3 +31,5 @@ let result = when(source) {
 	return resultOfCulculations
 }
 ``` 
+
+[when](https://github.com/smakeev/SwiftWhen/wiki/when-function) for more details.
