@@ -33,3 +33,16 @@ let result = when(source) {
 ``` 
 
 [when](https://github.com/smakeev/SwiftWhen/wiki/when-function) for more details.
+
+### Operators chaining casting.
+```swift
+let result = state == .finished => { 0 } =>? {
+	state == .working || state == .pausing => { 1 } =>? {
+		 state == .idle || state == .preparing || state == .ready => { 2 } =>! {
+			3
+		 }
+	}
+}
+```
+
+[Operators](https://github.com/smakeev/SwiftWhen/wiki/Operators) for more details.
