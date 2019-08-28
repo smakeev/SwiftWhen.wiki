@@ -1,6 +1,10 @@
-Welcome to the SwiftWhen wiki!
+## Welcome to the SwiftWhen wiki!
 
-SwiftWhen is a lib for iOS to support switch like operator with possibility to be used in expression.
+SwiftWhen is a lib for iOS to support expression like functional casting between types.
+
+It provides several ways.
+### A switch like operator ```When```
+```When``` is a class providing interface similar to ```switch``` operator but with possibility to be used in expression.
 
 Example:
 ```swift
