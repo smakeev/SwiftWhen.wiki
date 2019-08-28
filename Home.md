@@ -20,3 +20,14 @@ let result = When(number)
 Here we have a String by Int. 
 
 [When](https://github.com/smakeev/SwiftWhen/wiki/When) for more details.
+
+### ```when``` function. 
+
+If you have a rule how to create one type from another you may create a new function to be used in an expression or use ```when``` function which simply wraps this operation inside it's handler
+```swift
+let result = when(source) {
+	//Here could be any culculations 
+        let resultOfCulculations = calculations()
+	return resultOfCulculations
+}
+``` 
