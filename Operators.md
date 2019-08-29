@@ -1,5 +1,5 @@
 Operators:
-SwiftWhen provide several operators. 
+SwiftWhen provides several operators. 
 ```swift
 var nonOptionalResult = 3
 nonOptionalResult =? state == .finished => { 0 } =>? {
