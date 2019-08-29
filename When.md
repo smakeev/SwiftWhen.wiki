@@ -23,7 +23,7 @@ This is a value which will be used in ```cases``` as a parameter of ```case```'s
 [case](https://github.com/smakeev/SwiftWhen/wiki/case) and [default](https://github.com/smakeev/SwiftWhen/wiki/default)
 
 To be used as intended default is a method to be called last in a chain of cases.
-It provides a value of ```Result```? type and determines the ```Result``` type for the ```When``` and ```return`` type for each ```case```
+It provides a value of ```Result```? type and determines the ```Result``` type for the ```When``` and ```return``` type for each ```case```
 
 ```case``` returns ```self``` for current ```When``` instance and is used to create cases chain.
 ```case``` takes a block check if it is satisfied and result block which returns the ```Result``` value in this case.
